@@ -1,0 +1,44 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    max-width: 1312px;
+    background-color: rgb(180, 212, 241);
+    margin: 0 auto;
+}
+
+
+.header{
+    background-image: url('./img/picture1.jpg');
+    height: 580px;
+    position: relative;
+}
+
+ul{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    list-style-type:none;
+}
+
+.header h1{
+    align-content: center;
+    color:white;
+}
+
+.header ul li a{
+    float:left;
+    text-decoration:none;
+    color:white;
+    padding: 20px;
+}
+
+.header ul::after{
+    content:"";
+    display: table;
+    clear: both;
+}
